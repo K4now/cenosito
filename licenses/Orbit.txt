@@ -1,0 +1,37 @@
+Ценосито · Источники изображений для интерактивного полёта
+
+Модели, материалы и движение камеры созданы для проекта. Анимация,
+траектория, освещение, расстояния, время и масштаб иллюстративны.
+Это художественная визуализация, по ней нельзя вести навигацию.
+
+Earth surface — NASA Earth Observatory, Blue Marble Next Generation with topography,
+July 2004. Reto Stöckli, NASA Earth Observatory, NASA GSFC.
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/
+
+Night lights — NASA Earth Observatory, Black Marble 2016, grayscale.
+Joshua Stevens, using Suomi NPP VIIRS data from Miguel Román, NASA GSFC.
+https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/
+
+Clouds — NASA Earth Observatory, The Blue Marble.
+Reto Stöckli, Robert Simmon, NASA Goddard Space Flight Center.
+https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/
+
+Milky Way — NASA Scientific Visualization Studio, Deep Star Maps 2020,
+Ernie Wright. Stellar data include ESA/Gaia/DPAC, Gaia DR2.
+https://science.nasa.gov/svs/deep-star-maps-2020/
+
+Moon surface and displacement — CGI Moon Kit, NASA Goddard Space Flight Center,
+Arizona State University, Massachusetts Institute of Technology. LROC and LOLA.
+https://science.nasa.gov/svs/cgi-moon-kit/
+
+Maps were resampled, tonemapped or compressed for the WebGL renderer.
+NASA and the other contributors do not endorse this product.
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+Original texture sources for rebuilding the maps:
+cloud.jpg https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/cloud_combined_2048.jpg
+day.jpg https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography/july/world.topo.200407.3x21600x10800.jpg
+light.jpg https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144897/BlackMarble_2016_3km_gray.jpg
+sky.exr https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004800/a004851/milkyway_2020_4k.exr
+moon.jpg https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004720/lroc_color_2k.jpg
+height.jpg https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004720/ldem_3_8bit.jpg
